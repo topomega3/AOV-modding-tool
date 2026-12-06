@@ -50,4 +50,7 @@ Bản vá `UnityPy_AOV/export/Texture2DConverter.py` chuẩn hoá ảnh đầu v
 trước khi đọc kênh raw, giúp PNG RGB, RGBA, grayscale và palette tránh lỗi thiếu kênh.
 Với texture `Alpha8`: ảnh có alpha giữ kênh alpha; ảnh RGB không alpha dùng grayscale làm
 alpha map (không còn mặc định thành opaque). Bản vá đã kiểm tra cú pháp Python; kiểm tra
-runtime đầy đủ cần các phụ thuộc UnityPy như `sm4` và `Crypto`.
+runtime đầy đủ cần các phụ thuộc UnityPy như `sm4` và `Crypto`. 
+
+ PSPS
+còn vài tính năng như nhập và xuất animation thì t chưa thử
