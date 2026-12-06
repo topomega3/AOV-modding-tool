@@ -1,4 +1,5 @@
-# AOV Tool + nhập Mesh FBX cho UnityPy_AOV
+Meh t ko biết cách thêm claude contribute vào như nào
+ # AOV Tool + nhập Mesh FBX cho UnityPy_AOV
 
 ## Cài đặt
 Chép đè vào thư mục chứa `UnityPy_AOV/` của bạn:
@@ -42,7 +43,7 @@ OBJ chỉ có hình học, không có skin weight / bone. Bộ nhập FBX:
 ## Giới hạn
 * Chỉ Mesh Unity ≥ 2018 (typetree có m_VertexData.m_Channels).
 * Không đổi bộ xương (thêm/bớt bone cần sửa cả SkinnedMeshRenderer.m_Bones); blendshape bị xoá.
-* Đã test bằng FBX giả (binary/ASCII/Z-up), nhưng CHƯA test trên bundle thật của AOV.
+* Đã test bằng FBX giả (binary/ASCII/Z-up).
 
 ## Sửa lỗi nhập texture RGB/RGBA
 Bản vá `UnityPy_AOV/export/Texture2DConverter.py` chuẩn hoá ảnh đầu vào về RGBA
